@@ -100,7 +100,7 @@ export const forms = {
     eyebrow: 'Free analysis',
     heading: 'Run the numbers on a property before you offer',
     body:
-      'Send an address. Justus will model what it rents for, what it costs to hold, and what it looks like after management, because he manages 500 doors and knows what the line items really are.',
+      'Send an address. Justus will model what it rents for, what it costs to hold, and what it looks like after management, because he manages rental property and knows what the line items really are.',
     valueStack: [
       'Realistic rent based on what comparable units in the area are actually leasing for',
       'Operating costs modelled from a real portfolio, not a rule of thumb',

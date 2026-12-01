@@ -5,9 +5,9 @@
  */
 export const seo = {
   '/': {
-    title: 'Justus Kidd, Wichita real estate agent who also manages 500 doors',
+    title: 'Justus Kidd, Wichita real estate agent who also manages property',
     description:
-      'Licensed Kansas agent in Wichita. Thousands of showings, and a management company running more than 500 doors, so you find out what a house costs to own. Free home valuation.',
+      'Licensed Kansas agent in Wichita. Thousands of showings, plus a management company, so you find out what a house costs to own. Free home valuation.',
   },
   '/buy': {
     title: 'Buying a home in Wichita | Agent Kidd',
@@ -22,7 +22,7 @@ export const seo = {
   '/investors': {
     title: 'Investment property analysis in Wichita | Agent Kidd',
     description:
-      'Send an address and get back what it rents for, what it costs to hold, and what it looks like after management. Operating figures from a real 500-door portfolio.',
+      'Send an address and get back what it rents for, what it costs to hold, and what it looks like after management. Operating figures from a real Wichita rental portfolio.',
   },
   '/about': {
     title: 'About Justus Kidd, REALTOR® in Wichita, Kansas',

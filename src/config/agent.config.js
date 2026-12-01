@@ -90,7 +90,7 @@ export const brand = {
   // ── Verified stats ──────────────────────────────
   // Transaction count deliberately omitted — client decision 2026-07-27.
   stats: {
-    doors: '500+',
+    // Door count removed at the client's request (2026-12-01). Do not add it back.
     residents: '1,000+',
     showings: 'thousands',
     yearsInBusiness: 4,

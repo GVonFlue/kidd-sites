@@ -30,9 +30,9 @@ export const home = {
     // change is needed.
     // backdrop: { src: '/cornerstone/wichita.jpg', position: 'center 40%' },
     heading:
-      'We manage five hundred doors in Wichita, including the programs most companies will not take on.',
+      'We manage property across Wichita, including the programs most companies will not take on.',
     // Substring must match `heading` verbatim.
-    accent: 'five hundred doors',
+    accent: 'property across Wichita',
     body:
       'Cornerstone Management looks after single family homes, apartment buildings, and seven homeowner associations across the metro. That includes Section 8, HOPE VI, RAD and LIHTC compliance, which is detailed work most managers in this market decline.',
     primaryCta: { label: 'Get a free rent analysis', href: '/property-management#analysis' },
@@ -43,10 +43,10 @@ export const home = {
   proof: {
     heading: 'What we actually run',
     stats: [
-      { figure: '500+', label: 'doors under management' },
-      { figure: '170+', label: 'single family homes' },
-      { figure: '7', label: 'homeowner associations, 66 to 250 units each' },
+      { figure: '7', label: 'homeowner associations' },
+      { figure: '2', label: 'apartment buildings' },
       { figure: '1,000+', label: 'residents' },
+      { figure: '4', label: 'years running the business' },
     ],
   },
 

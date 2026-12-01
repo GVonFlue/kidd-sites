@@ -28,7 +28,7 @@ export const agentTicker = [
   'REALTOR®',
   'Elite Certified Agent',
   'WSU 25 Under 25, 2024',
-  '500+ doors under management',
+  'Founder, Cornerstone Management',
   'Economics and finance, WSU',
 ];
 

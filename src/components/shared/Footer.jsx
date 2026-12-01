@@ -1,4 +1,6 @@
 import PhoneLink from './PhoneLink';
+import ProtectedEmail from './ProtectedEmail';
+import { protectEmail } from './protect-email';
 
 /**
  * Footer — carries EVERY required disclosure, on EVERY page.
@@ -79,9 +81,7 @@ export default function Footer({ brand, otherBrand, nav = [], siteLinks = null }
               <PhoneLink phone={brand.phone} showLabel />
               <PhoneLink phone={brand.altPhone} showLabel />
               {brand.email ? (
-                <a href={`mailto:${brand.email}`} className="min-h-[44px] py-2">
-                  {brand.email}
-                </a>
+                <ProtectedEmail {...protectEmail(brand.email)} className="min-h-[44px] py-2" />
               ) : (
                 <Missing field="email" />
               )}
