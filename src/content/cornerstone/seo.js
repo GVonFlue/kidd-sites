@@ -2,7 +2,7 @@ export const seo = {
   '/': {
     title: 'Cornerstone Management | Property management in Wichita, Kansas',
     description:
-      'More than 500 doors under management across the Wichita metro. Single family, apartments, seven associations, and Section 8, HOPE VI, RAD and LIHTC compliance.',
+      'Property management across the Wichita metro. Single family homes, apartments, seven homeowner associations, and Section 8, HOPE VI, RAD and LIHTC compliance.',
   },
   '/property-management': {
     title: 'Property management for Wichita owners | Cornerstone Management',
@@ -12,7 +12,7 @@ export const seo = {
   '/hoa': {
     title: 'HOA management in Wichita | Cornerstone Management',
     description:
-      'Questions to ask your management company before you renew, written to be useful to your board whether or not you contact us. Seven associations, 66 to 250 units.',
+      'Questions to ask your management company before you renew, written to be useful to your board whether or not you contact us. Seven associations under management.',
   },
   '/commercial': {
     title: 'Commercial leasing in Wichita | Cornerstone Management',
@@ -32,7 +32,7 @@ export const seo = {
   '/about': {
     title: 'About Cornerstone Management | Wichita, Kansas',
     description:
-      'A small Wichita company running 500 doors, seven homeowner associations and more than a thousand residents, led by a licensed Kansas agent.',
+      'A small Wichita company managing homes, apartments, seven homeowner associations and more than a thousand residents, led by a licensed Kansas agent.',
   },
   '/contact': {
     title: 'Contact Cornerstone Management | Wichita, Kansas',

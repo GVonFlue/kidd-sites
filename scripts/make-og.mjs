@@ -8,11 +8,11 @@ import { mkdirSync } from 'node:fs';
 
 const BRANDS = [
   { key: 'agent', name: 'Agent Kidd', ground: '#FFFFFF', ink: '#1A1D1F', sub: 'rgba(26,29,31,.72)',
-    line: 'rgba(26,29,31,.10)', title: 'Most agents sell houses.<br>I also manage five hundred of them.',
+    line: 'rgba(26,29,31,.10)', title: 'Most agents sell houses.<br>I also manage them.',
     strap: 'Justus Kidd · Wichita, Kansas · Real Broker, LLC', photo: '/agent/justus-portrait.jpg' },
   { key: 'cornerstone', name: 'Cornerstone Management', ground: '#16191B', ink: '#FFFFFF', sub: 'rgba(255,255,255,.75)',
-    line: 'rgba(255,255,255,.12)', title: 'Five hundred doors<br>under management in Wichita.',
-    strap: '170+ single family homes · 7 associations · 1,000+ residents', photo: null },
+    line: 'rgba(255,255,255,.12)', title: 'Property management<br>across Wichita.',
+    strap: 'Single family · Apartments · 7 associations · 1,000+ residents', photo: null },
 ];
 
 // Same subdivision algorithm as the site's ParcelGrid, so the motif matches.

@@ -4,13 +4,13 @@ import { useEffect, useRef, useState } from 'react';
 /**
  * A number that counts up to itself when it scrolls into view.
  *
- * Justus's strongest asset on this site is four figures — 500+ doors, 1,000+
+ * Justus's strongest asset on this site is its figures — 1,000+
  * residents, 7 associations, 4 years. A number that lands is read; a number
  * that climbs is watched. This is the highest return on effort available on
  * the page, because the content is already the good part.
  *
  * IT PARSES THE STRING RATHER THAN TAKING A NUMBER. The content files hold
- * '500+' and '1,000+' as written, complete with their separators and suffixes,
+ * '1,000+' as written, complete with their separators and suffixes,
  * because that is what has to appear on screen and an editor should not have to
  * split a figure into three fields to change it. Prefix and suffix are
  * preserved exactly; only the digits animate. A figure with no digits at all is

@@ -20,12 +20,12 @@ export const home = {
   hero: {
     eyebrow: 'Wichita, Kansas',
     // Headline makes a claim, does not describe a category.
-    heading: 'Most agents sell houses. I also manage five hundred of them.',
+    heading: 'Most agents sell houses. I also manage them.',
     // One phrase of the headline lifted into brass. The substring must appear
     // verbatim in `heading` above — reword one and reword the other.
-    accent: 'five hundred of them',
+    accent: 'I also manage them',
     body:
-      'I am Justus Kidd. I have run thousands of showings across Wichita, and my management company looks after more than 500 doors in the same city. So when we walk a property together I can tell you what it costs to own it, not just what it costs to buy it.',
+      'I am Justus Kidd. I have run thousands of showings across Wichita, and my management company looks after single family homes, apartment buildings and seven homeowner associations in the same city. So when we walk a property together I can tell you what it costs to own it, not just what it costs to buy it.',
     primaryCta: { label: 'Get a free home valuation', href: '/sell#valuation' },
     secondaryCta: { label: 'Call or text Justus', href: 'tel:+13163902120' },
     // Photograph of Justus. No stock imagery anywhere on this build.
@@ -50,7 +50,6 @@ export const home = {
   proof: {
     heading: 'The short version',
     stats: [
-      { figure: '500+', label: 'doors under management' },
       { figure: '1,000+', label: 'residents in homes and associations we manage' },
       { figure: '7', label: 'homeowner associations' },
       { figure: '4', label: 'years running the business' },
@@ -89,7 +88,7 @@ export const home = {
   differentiator: {
     heading: 'Why the management side matters to you',
     body: [
-      'Running 500 doors means I see what happens to a house after the sale. I know which roofs in this city are at the end of their life, what a turnover really costs, and which builders answer the phone two years later.',
+      'Running a management company means I see what happens to a house after the sale. I know which roofs in this city are at the end of their life, what a turnover really costs, and which builders answer the phone two years later.',
       'That is not a sales pitch, it is just the arithmetic I do every day for other people. On the buying side it means I can tell you what a property costs to hold. On the selling side it means I know what buyers in Wichita are actually walking away from.',
     ],
   },
@@ -101,9 +100,9 @@ export const home = {
       'If you own property you would rather not manage yourself, that is the same company, the same person, and the same phone. Single family homes, apartment buildings, and seven homeowner associations across the Wichita metro, including the subsidised programmes most managers in this market decline.',
     // The same figures the Cornerstone site leads with. Evidence, not a claim.
     stats: [
-      { figure: '500+', label: 'doors under management' },
       { figure: '7', label: 'homeowner associations' },
       { figure: '1,000+', label: 'residents' },
+      { figure: '4', label: 'years running the business' },
     ],
     cta: { label: 'See how management works', href: 'https://cornerstonemgmt.co' },
     secondaryCta: { label: 'Available rentals', href: 'https://cornerstonemgmt.co/availability' },

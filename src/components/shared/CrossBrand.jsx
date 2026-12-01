@@ -23,7 +23,7 @@ export default function CrossBrand({ block, tone = 'deep' }) {
         <p className={`mt-5 text-[17px] leading-relaxed md:text-lg ${deep ? 'text-white/80' : 'text-ink/80'}`}>{block.body}</p>
 
         {/* The numbers are the argument. Saying "he also manages property" is a
-            claim; 500 doors and seven associations is evidence, and it is the
+            claim; seven associations and a thousand residents is evidence, and it is the
             same evidence the Cornerstone site leads with. */}
         {block.stats?.length ? (
           <dl className={`mt-9 grid grid-cols-3 gap-5 border-t pt-7 ${deep ? 'border-white/15' : 'border-line'}`}>

@@ -72,7 +72,8 @@ export function brandJsonLd(brandKey) {
     name: b.name,
     url: origin,
     telephone: b.phone.display,
-    email: b.email || undefined,
+    // email deliberately omitted: it is harvested from JSON-LD by spam bots.
+    // Customers reach Justus by phone or the contact form.
     image: b.photos?.square ? `${origin}${b.photos.square}` : undefined,
     address: {
       '@type': 'PostalAddress',

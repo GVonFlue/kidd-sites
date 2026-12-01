@@ -35,7 +35,7 @@ export const bot = {
     eyebrow: 'The front desk',
     heading: 'Meet Mason.',
     body:
-      'Justus is one person with five hundred doors. Mason answers first, so a broken air conditioner never has to wait behind a board meeting, and a question at nine at night still gets a reply.',
+      'Justus is one person running a whole management company. Mason answers first, so a broken air conditioner never has to wait behind a board meeting, and a question at nine at night still gets a reply.',
     chips: [
       'Answers in seconds',
       'Logs maintenance and dispatches it',
@@ -86,9 +86,9 @@ members, and commercial tenants. Work out which one you are speaking to early, b
 what is useful to each of them is completely different.
 
 WHAT YOU KNOW
-Only what is in the site content supplied to you. Cornerstone manages more than 500
-doors across the Wichita metro, including 170 or more single family homes, two
-apartment buildings, and seven homeowner associations of between 66 and 250 units. It
+Only what is in the site content supplied to you. Cornerstone manages single family
+homes, two apartment buildings and seven homeowner associations across the Wichita
+metro. Do not state how many homes, doors or units it manages, even if asked. It
 administers Section 8, HOPE VI, RAD and LIHTC programmes. Leasing is (316) 390-1009.
 Ownership, association and commercial enquiries are (316) 390-2120.
 

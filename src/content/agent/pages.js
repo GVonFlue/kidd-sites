@@ -76,7 +76,7 @@ export const sell = {
   // EVERY LINE IS GROUNDED IN SOMETHING THE SITE ALREADY ASSERTS. The valuation
   // written by hand with comparables attached, and the willingness to say wait,
   // are from the hero and the closing block. The repair judgement comes from the
-  // 500 doors and the turnovers, which is the differentiator on the home page.
+  // management portfolio and the turnovers, which is the differentiator on the home page.
   // Nothing here invents a fee, a timeline, a vendor or a guarantee, and nothing
   // characterises a buyer.
   process: {
@@ -91,7 +91,7 @@ export const sell = {
       },
       {
         label: 'Work out what is worth fixing',
-        line: 'Not every repair pays for itself. Running 500 doors means Justus has paid for a lot of turnovers, so he can tell you what buyers in Wichita actually price in and what you would be spending on for nothing.',
+        line: 'Not every repair pays for itself. Running a management company means Justus has paid for a lot of turnovers, so he can tell you what buyers in Wichita actually price in and what you would be spending on for nothing.',
       },
       {
         label: 'Set the asking price',
@@ -134,14 +134,14 @@ export const investors = {
     eyebrow: 'Investors',
     heading: 'The operating numbers come from a real portfolio, not a rule of thumb.',
     body:
-      'Send an address. You get back what it is likely to rent for, what it costs to hold, and what it looks like after management. Justus manages more than 500 doors in this city, so the line items are the ones he actually pays.',
+      'Send an address. You get back what it is likely to rent for, what it costs to hold, and what it looks like after management. Justus manages rental property across this city, so the line items are the ones he actually pays.',
     primaryCta: { label: 'Run the numbers on a property', href: '#analysis' },
     secondaryCta: { label: 'Call or text Justus', href: 'tel:+13163902120' },
   },
   edge: {
     heading: 'Why this is different from a spreadsheet',
     body: [
-      'Most investment analysis you will be shown uses a percentage for maintenance and a percentage for vacancy, and both are guesses. Cornerstone manages 500 doors across Wichita, most renting between five hundred and nine hundred dollars a month, so those figures come out of a portfolio rather than out of the air.',
+      'Most investment analysis you will be shown uses a percentage for maintenance and a percentage for vacancy, and both are guesses. Cornerstone manages rentals across Wichita, most renting between five hundred and nine hundred dollars a month, so those figures come out of a portfolio rather than out of the air.',
       'Justus studied economics and finance with a mathematics minor, and the buy side arithmetic is the part of this business he actually enjoys. If a deal does not work he will say so rather than talk you into it.',
     ],
   },
@@ -167,7 +167,7 @@ export const about = {
     eyebrow: 'About',
     heading: 'Justus Kidd',
     body:
-      'Licensed Kansas agent, brokered by Real Broker, LLC. He founded Cornerstone Management four years ago and it now looks after more than 500 doors and seven homeowner associations across the Wichita metro.',
+      'Licensed Kansas agent, brokered by Real Broker, LLC. He founded Cornerstone Management four years ago and it now looks after single family homes, apartment buildings and seven homeowner associations across the Wichita metro.',
     // The same cutout as the home hero, at the LARGE size. On every other page
     // the photograph is the second element and the headline is the first; on the
     // page that is entirely about him, they are co-equal. `size: 'lg'` is what

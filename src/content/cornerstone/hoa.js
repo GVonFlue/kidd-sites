@@ -59,7 +59,7 @@ export const hoa = {
   what: {
     heading: 'What we do for the associations we manage',
     body:
-      'Seven associations, between 66 and 250 units each, several of them still being built out. Newer communities have a specific problem: the developer hands over control while construction is ongoing, and the first boards inherit reserve studies and vendor arrangements they had no part in setting up.',
+      'Seven associations, several of them still being built out. Newer communities have a specific problem: the developer hands over control while construction is ongoing, and the first boards inherit reserve studies and vendor arrangements they had no part in setting up.',
     items: [
       { label: 'Financial administration', line: 'Assessments collected, budgets prepared, reserves tracked against the study.' },
       { label: 'Vendor management', line: 'Contracts held, work scheduled, invoices reconciled against what was agreed.' },
@@ -76,7 +76,7 @@ export const hoa = {
     heading: 'Prepared by',
     lines: [
       'Justus Kidd, licensed Kansas real estate agent, licence 251163, brokered by Real Broker, LLC.',
-      'Cornerstone Management LLC, Wichita. Seven associations and more than 500 doors under management.',
+      'Cornerstone Management LLC, Wichita. Seven homeowner associations under management.',
     ],
   },
 

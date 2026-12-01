@@ -155,11 +155,10 @@ export const brand = {
 
   // ── Verified stats ──────────────────────────────
   stats: {
-    doors: '500+',                   // client-confirmed 2026-07-27
-    singleFamily: '170+',            // live site homepage
+    // Door, home and unit counts removed at the client's request (2026-12-01).
+    // Do not add them back: this block is fed to the chatbot as verified facts.
     apartmentBuildings: 2,           // live site homepage
     hoas: 7,
-    hoaUnitRange: '66–250',
     residents: '1,000+',
     yearsInBusiness: 4,
   },
