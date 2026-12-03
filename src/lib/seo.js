@@ -45,6 +45,7 @@ export function pageMetadata(brandKey, route) {
       images: [ogImage],
     },
     robots: { index: true, follow: true },
+    ...(b.googleSiteVerification ? { verification: { google: b.googleSiteVerification } } : {}),
   };
 }
 

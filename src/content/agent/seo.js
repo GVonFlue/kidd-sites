@@ -39,5 +39,10 @@ export const seo = {
     description:
       'Call or text (316) 390-2120, or send a message. All three reach Justus rather than a call centre.',
   },
+  '/privacy': {
+    title: 'Privacy policy | Agent Kidd',
+    description:
+      "How Agent Kidd handles the details you share through this site's forms and chat: what is collected, why, who sees it and how to have it deleted.",
+  },
 };
 export default seo;

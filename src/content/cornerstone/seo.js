@@ -7,7 +7,7 @@ export const seo = {
   '/property-management': {
     title: 'Property management for Wichita owners | Cornerstone Management',
     description:
-      'Find out what your property should be renting for. Free, written by hand, nothing to sign. Marketing, screening, rent collection, maintenance and owner reporting included.',
+      'Find out what your property should be renting for. Free, written by hand, nothing to sign. Marketing, screening, rent, maintenance and owner reporting included.',
   },
   '/hoa': {
     title: 'HOA management in Wichita | Cornerstone Management',
@@ -38,6 +38,11 @@ export const seo = {
     title: 'Contact Cornerstone Management | Wichita, Kansas',
     description:
       'Leasing and maintenance: (316) 390-1009. Ownership, associations and commercial: (316) 390-2120. Two lines so you reach the right person first time.',
+  },
+  '/privacy': {
+    title: 'Privacy policy | Cornerstone Management',
+    description:
+      "How Cornerstone Management handles the details you share through this site's forms and chat: what is collected, why, who sees it and how to delete it.",
   },
 };
 export default seo;

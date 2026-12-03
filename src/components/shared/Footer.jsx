@@ -85,6 +85,17 @@ export default function Footer({ brand, otherBrand, nav = [], siteLinks = null }
               ) : (
                 <Missing field="email" />
               )}
+              {/* Google Business Profile (launch check W10). Shows once the
+                  profile URL is set in the brand config. */}
+              {brand.social?.google ? (
+                <a
+                  href={brand.social.google}
+                  rel="noopener"
+                  className="inline-flex min-h-[44px] items-center py-2 underline underline-offset-4"
+                >
+                  Find us on Google
+                </a>
+              ) : null}
             </div>
           </div>
 
@@ -137,7 +148,10 @@ export default function Footer({ brand, otherBrand, nav = [], siteLinks = null }
 
         <div className="mt-12 flex flex-col gap-2 border-t border-white/15 pt-6 text-xs text-white/60 md:flex-row md:justify-between">
           <p>
-            &copy; {year} {brand.legalName || brand.name}. All rights reserved.
+            &copy; {year} {brand.legalName || brand.name}. All rights reserved.{' '}
+            <a href="/privacy" className="underline underline-offset-2">
+              Privacy policy
+            </a>
           </p>
           <p>
             Built by{' '}
