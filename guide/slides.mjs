@@ -331,7 +331,7 @@ function stepBlock(s, [t, text, mistake, insider], i, y) {
     s.addText(txt, { x: ML, y: y + 0.23, w: CW, h: 0.6, fontFace: BODY, fontSize: 9.4, color: INK, lineSpacing: 13.5, margin: 0, valign: 'top' });
     y += 0.98;
   }
-  callout(s, 'Why this section exists', 'Most buyer guides stop at closing day because most agents do. I manage more than 500 doors and seven homeowner associations in this city, so I see the second half of the story every month. That is the part I can tell you about that nobody else in this market can.', y + 0.05, { dark: true, h: 0.9 });
+  callout(s, 'Why this section exists', 'Most buyer guides stop at closing day because most agents do. I manage homes, apartments and seven homeowner associations in this city, so I see the second half of the story every month. That is the part I can tell you about that nobody else in this market can.', y + 0.05, { dark: true, h: 0.9 });
 }
 
 /* ══ 12 Section 07 ══════════════════════════════════════════════════════════ */

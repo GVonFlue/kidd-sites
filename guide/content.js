@@ -5,8 +5,9 @@
  * WHAT IS VERIFIED AND WHAT IS NOT.
  * Everything said about Justus here comes from the client-confirmed config that
  * the website is built from: Kansas licence 251163, Real Broker LLC, four years
- * in business, thousands of showings, Cornerstone Management with more than 500
- * doors, seven homeowner associations and more than 1,000 residents.
+ * in business, thousands of showings, Cornerstone Management with single family
+ * homes, apartments, seven homeowner associations and more than 1,000 residents.
+ * No door, home or unit counts (removed at the client's request, 2026-12-01).
  *
  * Nothing about his personal history is invented. He is not given a backstory,
  * a hometown story, a former trade or a military record, because none of that
@@ -54,7 +55,7 @@ export const guide = {
     paras: [
       'If you are reading this, you are probably somewhere between "I think I want to buy a house" and "I have no idea where to start." That is a normal place to be. Almost everyone who has ever bought a home stood exactly where you are standing, googling things at eleven at night and feeling a little out of their depth.',
       'Here is the part nobody says out loud: buying your first home feels like a lot because it is a lot. It is likely the biggest cheque you have ever written, wrapped in paperwork written by people who get paid by the word, surrounded by advice from everyone who has ever owned a home and a few people who have not. The feeling is not a sign you are not ready. It is a sign you are paying attention.',
-      'A little about how I do this. I sell houses, and I also manage them. My company, Cornerstone Management, looks after more than 500 doors and seven homeowner associations here in Wichita, with more than a thousand residents living in them. That means I do not stop thinking about a house on closing day. I am the one who gets the call three years later when the furnace quits in January, and I have read the repair invoice.',
+      'A little about how I do this. I sell houses, and I also manage them. My company, Cornerstone Management, looks after single family homes, apartment buildings and seven homeowner associations here in Wichita, with more than a thousand residents living in them. That means I do not stop thinking about a house on closing day. I am the one who gets the call three years later when the furnace quits in January, and I have read the repair invoice.',
       'That changes what I notice when we walk a property. Most agents can tell you what a house costs to buy. I can tell you what it costs to own, because I own that problem for hundreds of houses in this city every month.',
       'So I made this. Not a brochure. Not a sales pitch dressed up as value. An actual guide that walks you through the whole thing in plain English, with the local parts that only matter if you are buying here.',
       'My commitment is simple. I would rather you make a good decision than a fast one. Read it, mark it up, bring me your questions. Whether you buy next month or next year, whether you use me or not, you will walk away knowing how this actually works.',
@@ -232,7 +233,7 @@ export const guide = {
     cols: [
       ['What you can expect', 'Straight answers, fast. If a house is a bad idea I will tell you, even if it means we keep looking. I would rather lose a sale than watch you buy a headache.'],
       ['How I communicate', 'Like a normal person. Text me, call me, send me a listing at midnight. No jargon, no runaround, and I do not disappear once there is a contract.'],
-      ['What I bring that is different', 'I manage more than 500 doors in this city. I know what these houses cost to run, which repairs actually hurt, and what a property is worth to hold, not just to buy.'],
+      ['What I bring that is different', 'I run a property management company in this city. I know what these houses cost to run, which repairs actually hurt, and what a property is worth to hold, not just to buy.'],
       ['My commitment to educating you', 'You just read a guide instead of a pitch. I would rather you understand the decision than take my word for it. Informed buyers make confident ones.'],
     ],
     pull: 'I would rather earn your trust by showing up than talk you into anything.',
