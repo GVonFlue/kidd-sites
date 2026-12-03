@@ -5,7 +5,8 @@ import { useEffect, useRef, useState } from 'react';
  * The live conversation. Build Standard §9.
  *
  * Opens on a short scripted sample so the panel demonstrates rather than just
- * invites. The sample is labelled "Sample" on every line and is cleared the
+ * invites. It is headed "Example conversation", each visitor line is labelled
+ * "Example visitor", and it is cleared the
  * instant a real message is sent, so it can never be mistaken for a real
  * customer exchange.
  *
@@ -90,11 +91,19 @@ export default function BotClient({ brand, botName, chips, greeting, demo = [], 
       >
         <p className={`max-w-prose leading-relaxed ${deep ? 'text-white/90' : 'text-ink/90'}`}>{greeting}</p>
 
+        {/* Launch check W12 (2026-12-03): the scripted sample is plainly marked as
+            an example, so nobody reads it as a real customer's conversation. */}
+        {!started && demo.length ? (
+          <p className={`font-mono text-[10px] uppercase tracking-[0.09em] ${deep ? 'text-white/70' : 'text-ink/70'}`}>
+            Example conversation &middot; not a real customer
+          </p>
+        ) : null}
+
         {!started && demo.slice(0, demoStep).map((m, i) => (
           <div key={i} className={m.from === 'bot' ? '' : 'flex justify-end'}>
             <div className={`max-w-[92%] break-words rounded-2xl px-3.5 py-2.5 sm:max-w-[88%] sm:px-4 sm:py-3 ${m.from === 'bot' ? bubbleBot : bubbleThem}`}>
               <span className={`mb-1 block font-mono text-[10px] uppercase tracking-[0.09em] ${deep ? 'text-white/70' : 'text-ink/70'}`}>
-                {m.from === 'bot' ? botName : 'Sample'}
+                {m.from === 'bot' ? botName : 'Example visitor'}
               </span>
               <span className="block text-[15px] leading-relaxed">{m.text}</span>
               {m.meta ? (

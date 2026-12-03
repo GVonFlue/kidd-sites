@@ -43,10 +43,11 @@ export const bot = {
     { from: 'bot', text: 'Most people start exactly there. The short version is you probably need a lot less down than you think, and finding out costs nothing and commits you to nothing.' },
     { from: 'them', text: 'How much do you actually need?' },
     { from: 'bot', text: 'Less than the twenty percent everyone quotes. There are loans that start at three percent down, and some at zero if you qualify. Are you thinking about this year, or further out?' },
-    { from: 'them', text: 'Maybe this spring. I am Dana, 316 555 0134' },
-    { from: 'bot', text: 'Got it, Dana. Justus will follow up on that number. What email should he send the buyer guide to?' },
-    { from: 'them', text: 'dana@example.com' },
-    { from: 'bot', text: 'Sent through. You will have the guide and a real answer on your number, not a sales call.', meta: 'both details captured' },
+    // No made-up names, phone numbers or emails in the example (launch check W12).
+    { from: 'them', text: 'Maybe this spring. Can Justus reach out?' },
+    { from: 'bot', text: 'Happy to set that up. Leave your number and email here and Justus will follow up himself, with the buyer guide.' },
+    { from: 'them', text: 'Done, just sent them.' },
+    { from: 'bot', text: 'Sent through. You will have the guide and a real answer from Justus, not a sales call.', meta: 'both details captured' },
   ],
 /**
    * System prompt. Built from the brand config and the content files so the bot

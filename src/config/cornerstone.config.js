@@ -13,6 +13,10 @@ export const brand = {
   shortName: 'Cornerstone',           // used in the nav pill, where space is tight
   tagline: null,                     // written in Phase 2
   domain: 'cornerstonemgmt.co',
+  // Google Search Console HTML-tag verification. Paste ONLY the content="…"
+  // value from Search Console (URL-prefix property, HTML tag method). null = no tag.
+  // A DNS TXT record (Domain property) is the better method and needs no code.
+  googleSiteVerification: null,
 
   // ── Contact ─────────────────────────────────────
   // Two lines, deliberately routed. Leasing is the default; sales carries the

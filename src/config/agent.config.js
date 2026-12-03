@@ -15,6 +15,10 @@ export const brand = {
   shortName: 'Agent Kidd',           // used in the nav pill, where space is tight
   tagline: null,                     // written in Phase 2
   domain: 'agentkidd.com',
+  // Google Search Console HTML-tag verification. Paste ONLY the content="…"
+  // value from Search Console (URL-prefix property, HTML tag method). null = no tag.
+  // A DNS TXT record (Domain property) is the better method and needs no code.
+  googleSiteVerification: null,
 
   // ── Contact ─────────────────────────────────────
   // Sales line. Confirmed by client 2026-07-27.

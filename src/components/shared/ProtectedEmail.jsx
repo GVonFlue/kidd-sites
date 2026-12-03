@@ -1,30 +1,33 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 
 /**
- * The footer email, kept out of the HTML and out of the page payload.
+ * The footer email, click to reveal (launch check W13, 2026-12-03).
  *
- * Scrapers read the raw HTML and the React payload looking for anything shaped
- * like name@domain. This component never receives the address in that shape:
- * the server passes the two halves reversed, and the browser puts them back
- * together after the page loads. People see the same mailto link as before.
+ * The address is never in the HTML, the React payload or the rendered page
+ * until a person clicks. The server passes the two halves reversed; the click
+ * puts them back together. Scrapers, including ones that run JavaScript, see a
+ * "Show email" link and nothing shaped like name@domain.
  *
- * Without JavaScript (and to a bot that does not run it) the link is a plain
- * "Send a message" link to the contact page, which has the protected form.
+ * Without JavaScript the link goes to the contact page, which has the
+ * protected form, so nobody is stuck.
  */
 export default function ProtectedEmail({ u, d, fallbackHref = '/contact', className = '' }) {
   const [address, setAddress] = useState(null);
 
-  useEffect(() => {
-    const rev = (s) => s.split('').reverse().join('');
-    setAddress(`${rev(u)}@${rev(d)}`);
-  }, [u, d]);
-
   if (!address) {
     return (
-      <a href={fallbackHref} className={className}>
-        Send a message
+      <a
+        href={fallbackHref}
+        className={className}
+        onClick={(e) => {
+          e.preventDefault();
+          const rev = (s) => s.split('').reverse().join('');
+          setAddress(`${rev(u)}@${rev(d)}`);
+        }}
+      >
+        Show email address
       </a>
     );
   }
@@ -35,4 +38,3 @@ export default function ProtectedEmail({ u, d, fallbackHref = '/contact', classN
     </a>
   );
 }
-
