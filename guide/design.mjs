@@ -182,7 +182,7 @@ add(`
   ${g.ownership.points.map(([h, txt]) => `<h3 style="margin-top:.16in">${esc(h)}</h3><p style="font-size:9.8pt">${esc(txt)}</p>`).join('')}
   <div style="margin-top:.16in" class="callout dark">
     <span class="eyebrow">Why this section exists</span>
-    <p>Most buyer guides stop at closing day because most agents do. I manage more than <strong>500 doors</strong> and <strong>seven homeowner associations</strong> in this city, so I see the second half of the story every month. That is the part I can tell you about that nobody else in this market can.</p>
+    <p>Most buyer guides stop at closing day because most agents do. I manage homes, apartments and <strong>seven homeowner associations</strong> in this city, so I see the second half of the story every month. That is the part I can tell you about that nobody else in this market can.</p>
   </div>
 `, { label: 'The ownership cost', grid: { seed: 23, w: 1200, h: 1550 } });
 
